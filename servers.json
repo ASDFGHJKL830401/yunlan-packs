@@ -1,16 +1,16 @@
 {
   "servers": [
     {
-      "id": "vanilla121",
+      "id": "vanilla1211",
       "name": "服务器一",
-      "title": "原版 1.12.1",
-      "version": "1.12.1",
+      "title": "原版 1.21.1",
+      "version": "1.21.1",
       "address": "",
       "packs": [
-        "https://chuanjiabao.tail7d89fa.ts.net/yunlan/gh/ASDFGHJKL830401/yunlan-vanilla/releases/download/client-v1.12.1/yunlan-vanilla-1.12.1.mrpack",
-        "https://ghfast.top/https://github.com/ASDFGHJKL830401/yunlan-vanilla/releases/download/client-v1.12.1/yunlan-vanilla-1.12.1.mrpack",
-        "https://gh-proxy.com/https://github.com/ASDFGHJKL830401/yunlan-vanilla/releases/download/client-v1.12.1/yunlan-vanilla-1.12.1.mrpack",
-        "https://github.com/ASDFGHJKL830401/yunlan-vanilla/releases/download/client-v1.12.1/yunlan-vanilla-1.12.1.mrpack"
+        "https://chuanjiabao.tail7d89fa.ts.net/yunlan/gh/ASDFGHJKL830401/yunlan-vanilla/releases/download/client-v1.21.1/yunlan-vanilla-1.21.1.mrpack",
+        "https://ghfast.top/https://github.com/ASDFGHJKL830401/yunlan-vanilla/releases/download/client-v1.21.1/yunlan-vanilla-1.21.1.mrpack",
+        "https://gh-proxy.com/https://github.com/ASDFGHJKL830401/yunlan-vanilla/releases/download/client-v1.21.1/yunlan-vanilla-1.21.1.mrpack",
+        "https://github.com/ASDFGHJKL830401/yunlan-vanilla/releases/download/client-v1.21.1/yunlan-vanilla-1.21.1.mrpack"
       ]
     },
     {
